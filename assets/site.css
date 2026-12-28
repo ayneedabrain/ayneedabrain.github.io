@@ -72,7 +72,7 @@ button {
   width: min(1440px, 100%);
   min-height: 100vh;
   margin: 0 auto;
-  padding: 78px clamp(18px, 3.4vw, 52px) 38px;
+  padding: 8px clamp(18px, 3.4vw, 52px) 38px;
 }
 
 .postcard-nav {
@@ -532,10 +532,6 @@ a.project-card:focus-visible .project-status {
   .postcard-links {
     flex-wrap: wrap;
     justify-content: flex-start;
-  }
-
-  .postcard-shell {
-    padding-top: 82px;
   }
 
   .postcard h1 {
