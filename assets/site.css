@@ -72,7 +72,7 @@ button {
   width: min(1440px, 100%);
   min-height: 100vh;
   margin: 0 auto;
-  padding: 8px clamp(18px, 3.4vw, 52px) 38px;
+  padding: 28px clamp(18px, 3.4vw, 52px) 38px;
 }
 
 .postcard-nav {
@@ -524,6 +524,10 @@ a.project-card:focus-visible .project-status {
 }
 
 @media (max-width: 720px) {
+  .postcard-shell {
+    padding-top: 32px;
+  }
+
   .postcard-nav {
     align-items: flex-start;
     flex-direction: column;
